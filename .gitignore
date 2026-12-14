@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+validator*.jar
+xrechnung-config/
+config.zip
+kosit.log

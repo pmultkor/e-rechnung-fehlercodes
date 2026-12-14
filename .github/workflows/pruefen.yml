@@ -1,0 +1,37 @@
+name: Beispiele mit KoSIT prüfen
+
+on:
+  push:
+  pull_request:
+  schedule:
+    - cron: "0 6 * * 1"
+
+jobs:
+  pruefen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: KoSIT-Validator und Konfiguration XRechnung 3.0.2 laden
+        run: |
+          curl -fsSL -o validator.jar https://github.com/itplr-kosit/validator/releases/download/v1.6.3/validator-1.6.3-standalone.jar
+          curl -fsSL -o config.zip https://github.com/itplr-kosit/validator-configuration-xrechnung/releases/download/v2026-08-31/xrechnung-3.0.2-validator-configuration-2026-08-31.zip
+          unzip -q config.zip -d xrechnung-config
+      - name: Validator starten
+        run: |
+          java -jar validator.jar -s xrechnung-config/scenarios.xml -r xrechnung-config -D -H 127.0.0.1 -P 8080 -G > kosit.log 2>&1 &
+          for i in $(seq 1 60); do
+            curl -fs http://127.0.0.1:8080/server/health > /dev/null && exit 0
+            sleep 2
+          done
+          cat kosit.log
+          exit 1
+      - name: Beispiele prüfen
+        run: python werkzeuge/pruefen.py http://127.0.0.1:8080
