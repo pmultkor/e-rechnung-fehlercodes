@@ -1,5 +1,7 @@
 # German e-invoices: KoSIT validator error codes with examples
 
+[![KoSIT-Prüfung](https://github.com/pmultkor/e-rechnung-fehlercodes/actions/workflows/pruefen.yml/badge.svg)](https://github.com/pmultkor/e-rechnung-fehlercodes/actions/workflows/pruefen.yml)
+
 [Deutsch](README.md)
 
 The KoSIT validator reports problems in an XRechnung or ZUGFeRD file with codes such as `BR-DE-15` or `BR-CO-10`. For each common code, this repository gives:

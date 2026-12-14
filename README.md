@@ -1,5 +1,7 @@
 # E-Rechnung: Fehlercodes des KoSIT-Validators mit Beispielen
 
+[![KoSIT-Prüfung](https://github.com/pmultkor/e-rechnung-fehlercodes/actions/workflows/pruefen.yml/badge.svg)](https://github.com/pmultkor/e-rechnung-fehlercodes/actions/workflows/pruefen.yml)
+
 [English](README.en.md)
 
 Der KoSIT-Validator meldet Fehler in einer XRechnung oder ZUGFeRD-Datei mit Codes wie `BR-DE-15` oder `BR-CO-10`. Hier steht zu jedem häufigen Code:
