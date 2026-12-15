@@ -82,6 +82,10 @@ Ohne eigene Installation lässt sich eine Datei im Browser prüfen: [E-Rechnung-
 - Die Texte der Meldungen stehen im Prüfbericht von KoSIT. Hier stehen sie nicht noch einmal.
 - ZUGFeRD-PDF (PDF/A-3) prüft KoSIT nicht. Das macht zum Beispiel Mustang.
 
+## Verwandt
+
+- [Codelisten für XRechnung und ZUGFeRD auf Deutsch](https://github.com/pmultkor/e-rechnung-codelisten): Rechnungsart, Zahlungsart, USt-Kategorie, Einheiten und mehr, als CSV und JSON
+
 ## Mitmachen
 
 Fehler gefunden oder einen Code, der hier fehlt? Bitte ein Issue anlegen, am besten mit der Meldung aus dem Prüfbericht. Echte Rechnungen bitte nicht hochladen.

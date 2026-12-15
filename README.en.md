@@ -39,6 +39,10 @@ To check a single file in the browser, without installing anything: [Rechpost e-
 - The message texts are in the KoSIT report and are not repeated here.
 - KoSIT does not check the PDF/A-3 part of a ZUGFeRD file. Tools such as Mustang do.
 
+## Related
+
+- [XRechnung and ZUGFeRD code lists explained](https://github.com/pmultkor/e-rechnung-codelisten), as CSV and JSON
+
 ## License
 
 [MIT](LICENSE). Published by [Rechpost](https://rechpost.com/).
